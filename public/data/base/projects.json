@@ -1,0 +1,100 @@
+{
+  "projects": [
+    {
+      "name": "Order Matching Engine",
+      "tagline": "High-performance trading engine for real-time workloads",
+      "tech": ["C++", "C#", "Multithreading", "REST APIs", "Docker", "AWS"],
+      "problem": "Ultra-low latency, high throughput matching under concurrency.",
+      "solution": "Optimized order book with multithreading and safe concurrency; REST APIs; Dockerized for AWS.",
+      "impact": "Reliable, low-latency matching under heavy load."
+    },
+    {
+      "name": "EchoLens",
+      "tagline": "AI platform to detect technical debt and risks",
+      "tech": ["Python", "ML", "Semantic Analysis", "3D Visualization", "Dashboards"],
+      "problem": "Hidden technical debt and risks across large codebases.",
+      "solution": "Semantic commit analysis, risk prediction, and 3D dependency maps.",
+      "impact": "Early risk detection and reduced maintenance cost."
+    },
+    {
+      "name": "Med-Pilot",
+      "tagline": "AI-driven clinical decision support",
+      "tech": ["FastAPI", "PostgreSQL", "Embeddings", "Multi-Agent Systems", "Healthcare APIs"],
+      "problem": "Clinicians overwhelmed by literature and time-sensitive decisions.",
+      "solution": "Semantic search and multi-agent analysis integrating PubMed and ClinicalTrials.gov.",
+      "impact": "Actionable clinical insights; evidence-based support."
+    },
+    {
+      "name": "Secure File Encryption Utility",
+      "tagline": "Robust encryption focused on security and performance",
+      "tech": ["Python", "AES", "Cryptography", "NumPy", "CLI"],
+      "problem": "Secure file encryption with correct key management.",
+      "solution": "AES-CBC with PKCS#7; modular key handling; optimized bytes.",
+      "impact": "Secure, user-friendly encryption utility."
+    },
+    {
+      "name": "Music Genre Classification",
+      "tagline": "ML system for automatic genre detection",
+      "tech": ["Python", "Librosa", "scikit-learn", "Matplotlib"],
+      "problem": "Manual classification is time-consuming and subjective.",
+      "solution": "Audio feature extraction and classification pipeline.",
+      "impact": "End-to-end ML workflow; 67% accuracy."
+    },
+    {
+      "name": "Gesture Selfie",
+      "tagline": "Hand gesture-driven selfie capture",
+      "tech": ["Python", "OpenCV"],
+      "problem": "Manual interaction interrupts natural photo experience.",
+      "solution": "Gesture detection triggers camera capture from live feed.",
+      "impact": "Intuitive hands-free camera control."
+    },
+    {
+      "name": "Sentiment Analysis for Product Rating",
+      "tagline": "NLP-powered sentiment scoring of reviews",
+      "tech": ["Python", "NLP"],
+      "problem": "Summarizing vast feedback for satisfaction trends.",
+      "solution": "Parse and classify reviews into sentiment categories.",
+      "impact": "Actionable sentiment scores for platforms."
+    },
+    {
+      "name": "Echelons",
+      "tagline": "Deep code intelligence for architectural risk",
+      "tech": ["Python", "Static Analysis", "Graph Analysis", "ML"],
+      "problem": "Understanding architectural complexity and hidden dependencies.",
+      "solution": "Structural and semantic analysis with risk pattern surfacing.",
+      "impact": "Informed refactoring and design decisions."
+    },
+    {
+      "name": "Disappearing Message System",
+      "tagline": "Secure, time-bound messaging with expiration",
+      "tech": ["System Design", "Distributed Systems", "Security"],
+      "problem": "Indefinite data retention increases privacy risks.",
+      "solution": "Messages expire with lifecycle guarantees and consistency models.",
+      "impact": "Privacy-focused, scalable ephemeral messaging design."
+    },
+    {
+      "name": "YouTube Data Harvesting API",
+      "tagline": "Scalable pipeline for YouTube metadata",
+      "tech": ["Python", "REST APIs", "Data Engineering", "YouTube API"],
+      "problem": "Analyzing trends at scale with API limits.",
+      "solution": "Structured data extraction and clean APIs for analytics.",
+      "impact": "Large-scale insights on content trends."
+    },
+    {
+      "name": "FlowOncology",
+      "tagline": "Web platform streamlining oncology workflows",
+      "tech": ["Web Development", "Backend APIs", "Healthcare Systems"],
+      "problem": "Complex, fragmented oncology processes.",
+      "solution": "Centralized workflows with domain-driven design.",
+      "impact": "Improved efficiency and data accessibility."
+    },
+    {
+      "name": "College Placement Management System",
+      "tagline": "Multi-role platform for campus recruitment",
+      "tech": ["Web Dev", "APIs", "Database", "Auth", "RBAC"],
+      "problem": "Coordinating students, recruiters, and admins at scale.",
+      "solution": "Secure auth, normalized schemas, and automated workflows.",
+      "impact": "60% reduction in manual effort; improved transparency."
+    }
+  ]
+}

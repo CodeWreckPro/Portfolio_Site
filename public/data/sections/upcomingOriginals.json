@@ -1,0 +1,6 @@
+{
+  "cards": [
+    { "id": "interview", "template": "The amazing interview experience at {Company}" },
+    { "id": "life", "template": "Life at {Company}" }
+  ]
+}

@@ -1,0 +1,28 @@
+.grid {
+  display: grid;
+  gap: 16px;
+}
+.card {
+  background: var(--card-dark);
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid #22232b;
+  transition: transform 240ms ease, box-shadow 240ms ease;
+}
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+}
+.company {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.timeline {
+  color: var(--text-secondary-dark);
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.list {
+  margin: 0;
+  padding-left: 18px;
+}

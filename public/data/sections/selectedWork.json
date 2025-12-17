@@ -1,0 +1,6 @@
+{
+  "modal": {
+    "enabled": true,
+    "showFields": ["problem", "solution", "impact"]
+  }
+}

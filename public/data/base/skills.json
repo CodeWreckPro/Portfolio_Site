@@ -1,0 +1,12 @@
+{
+  "groups": [
+    { "id": "programming", "title": "Programming", "items": ["C", "C++", "C#", "Java", "Python", "Go", "JavaScript", "TypeScript", "SQL"] },
+    { "id": "frameworks", "title": "Frameworks & Platforms", "items": [".NET Core", "Spring Boot", "Angular", "FreeRTOS", "Zephyr", "Embedded Linux"] },
+    { "id": "databases", "title": "Databases & Data Systems", "items": ["MongoDB", "MySQL", "PostgreSQL", "Redis", "SSAS", "Power BI"] },
+    { "id": "cloud", "title": "Cloud & DevOps", "items": ["Azure", "AWS", "Kubernetes", "Docker", "Git", "CI/CD", "KQL", "Telemetry"] },
+    { "id": "testing", "title": "Automation & Testing", "items": ["Playwright", "Selenium", "NUnit", "xUnit", "Contract testing", "HIL"] },
+    { "id": "ai", "title": "AI, ML & Computer Vision", "items": ["OpenCV", "Mediapipe", "scikit‑learn", "NumPy", "Pandas", "Matlab", "LabVIEW", "Jupyter"] },
+    { "id": "embedded", "title": "Embedded & Systems Engineering", "items": ["ARM Cortex‑M", "STM32", "ESP32", "UART", "SPI", "I²C", "GPIO", "Linux kernel modules", "Valgrind", "perf"] },
+    { "id": "tools", "title": "Tools & IDEs", "items": ["Visual Studio", "IntelliJ IDEA", "CLion", "Jupyter", "Logic analyzers", "Oscilloscopes"] }
+  ]
+}

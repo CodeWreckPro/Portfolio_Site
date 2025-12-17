@@ -1,0 +1,40 @@
+{
+  "roles": [
+    {
+      "id": "siemens-se1",
+      "company": "Siemens Healthineers",
+      "title": "Software Engineer 1 (Advanced Therapy)",
+      "timeline": "July 2023 – Present",
+      "highlights": [
+        "Engineered mission-critical medical imaging systems in regulated environments using MVVM and microservices",
+        "Enhanced 7 of 11 imaging pipelines for reliability and scalability",
+        "Architected CI/CD pipelines on AWS and Azure DevOps; 40% faster releases",
+        "Reduced production defects by 20% via validation pipelines and automated tests",
+        "Implemented NUnit/xUnit suites and integration pipelines",
+        "Refactored legacy codebases into modular, test-driven components aligned with IEC 62304",
+        "Developed RESTful APIs and WCF services integrating PACS/HIS",
+        "Drove SonarQube adoption; improved code quality metrics by 25%",
+        "Analyzed performance bottlenecks across compute, memory, and I/O"
+      ]
+    },
+    {
+      "id": "siemens-intern",
+      "company": "Siemens Healthineers",
+      "title": "Software Engineer Intern",
+      "timeline": "February 2023 – July 2023",
+      "highlights": [
+        "Designed scalable infrastructure for medical imaging software under industry standards",
+        "Built DevOps functionality with Angular front-end, .NET C# backend, REST APIs; 60% time saved"
+      ]
+    },
+    {
+      "id": "beneath-a-tree",
+      "company": "Beneath-a-Tree",
+      "title": "Techno-Managerial STEM Intern",
+      "timeline": "February 2022 – March 2022",
+      "highlights": [
+        "STEM Trainer in Rural Gujarat; event planning and resource management"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Let’s personalize",
+  "fields": [
+    { "id": "name", "label": "Name", "required": true },
+    { "id": "company", "label": "Company", "required": true },
+    { "id": "email", "label": "Email (optional)", "required": false }
+  ],
+  "submitLabel": "Enter"
+}
